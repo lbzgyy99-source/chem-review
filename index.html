@@ -15,6 +15,14 @@ button.ghost{background:#efe7da;color:#6b7f6e}button:disabled{opacity:.45}
 .hide{display:none}h3{margin:0 0 6px}
 </style></head><body><div class="wrap">
 <div class="hero"><h1>无机及分析化学</h1><p>第2章 化学热力学基础（样板）</p><p>教材页 037–039 · 思考题 2-1~2-9 · 习题 2-1~2-15</p></div>
+<section class="card"><h3>打开慢 / 显示有问题？复制网址到浏览器打开</h3>
+<p class="muted">微信、QQ里打开可能较慢，复制下面网址到手机浏览器打开更稳。</p>
+<div class="row"><input id="copyUrl" readonly value="https://lbzgyy99-source.github.io/chem-review/" style="flex:2;padding:12px;border:1px solid #e3d9c8;border-radius:12px;font:inherit;background:#fffdf7">
+<button onclick="copyLink()">一键复制网址</button></div>
+<p class="muted" id="copyMsg"></p></section>
+<script>function copyLink(){var i=document.getElementById('copyUrl');i.select();
+try{navigator.clipboard.writeText(i.value)}catch(e){document.execCommand('copy')}
+document.getElementById('copyMsg').textContent='已复制！打开手机浏览器，粘贴到地址栏即可。'}</script>
 <section class="card"><h3>两个入口</h3><div class="row">
 <button onclick="show('know')">知识点精讲</button>
 <button onclick="show('quiz')">教材习题解析</button></div>
